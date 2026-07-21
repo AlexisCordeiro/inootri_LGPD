@@ -1,4 +1,4 @@
-# Inootri — Arquitetura de Software Aderente à LGPD
+# inootri — Arquitetura de Software Aderente à LGPD
 
 Artefatos de código do TCC **"Arquitetura de Software Aderente à LGPD para Plataformas de Nutrição e Bem-Estar: um Estudo de Caso no Inootri"**.
 
